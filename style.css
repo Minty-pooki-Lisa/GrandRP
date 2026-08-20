@@ -1,0 +1,477 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --red: #ff1e2d;
+    --red-dark: #b5000b;
+    --bg: #080808;
+    --bg-light: #101010;
+    --card: #121212;
+    --card-hover: #181818;
+    --text: #ffffff;
+    --text-muted: #a3a3a3;
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background: rgba(8, 8, 8, 0.82);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid var(--border);
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.navbar nav a:hover {
+    color: var(--red);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 120px 20px 80px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 0, 20, 0.18),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(180, 0, 10, 0.12),
+            transparent 45%
+        ),
+        #080808;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.small-title {
+    color: var(--red);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: -4px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero-text {
+    margin-top: 25px;
+    color: #aaa;
+    font-size: 18px;
+}
+
+.hero-button {
+    display: inline-block;
+
+    margin-top: 35px;
+    padding: 14px 28px;
+
+    color: white;
+    text-decoration: none;
+
+    background: var(--red);
+
+    border-radius: 8px;
+
+    font-weight: 700;
+
+    box-shadow: 0 0 30px rgba(255, 30, 45, 0.25);
+
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 40px rgba(255, 30, 45, 0.45);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    padding: 120px 7%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.section-title {
+    margin-bottom: 60px;
+}
+
+.section-title p {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.section-title h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.1;
+    margin-top: 10px;
+}
+
+.section-title span {
+    display: block;
+    color: var(--text-muted);
+    margin-top: 10px;
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.info-container {
+    max-width: 1000px;
+}
+
+.info-container > h3 {
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.info-container p {
+    color: #b8b8b8;
+    margin-bottom: 22px;
+}
+
+.info-container strong {
+    color: white;
+}
+
+.story-block {
+    margin-top: 70px;
+}
+
+.story-block h3 {
+    font-size: 27px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+blockquote {
+    margin: 35px 0;
+    padding: 25px 30px;
+
+    border-left: 3px solid var(--red);
+
+    background: linear-gradient(
+        90deg,
+        rgba(255, 30, 45, 0.08),
+        transparent
+    );
+
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.red-heading {
+    color: var(--red);
+    font-size: 35px;
+    margin: 25px 0;
+}
+
+.final-text {
+    margin-top: 80px;
+    padding: 45px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 30, 45, 0.2);
+    border-radius: 14px;
+
+    background: rgba(255, 30, 45, 0.04);
+}
+
+.final-text h3 {
+    color: var(--red);
+    font-size: 30px;
+}
+
+
+/* =========================
+   RULES
+========================= */
+
+.rules-section {
+    max-width: 1200px;
+}
+
+.rules-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.rule-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    background: var(--card);
+
+    transition: 0.3s;
+}
+
+.rule-card:hover {
+    border-color: rgba(255, 30, 45, 0.3);
+}
+
+.rule-header {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 27px 30px;
+
+    border: none;
+    background: transparent;
+    color: white;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.rule-header small {
+    color: var(--red);
+    font-weight: 800;
+    font-size: 12px;
+}
+
+.rule-header h3 {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+.rule-header p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+.arrow {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 30, 45, 0.1);
+
+    color: var(--red);
+
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+.rule-card.active .arrow {
+    transform: rotate(45deg);
+    background: var(--red);
+    color: white;
+}
+
+
+/* =========================
+   RULE CONTENT
+========================= */
+
+.rule-content {
+    max-height: 0;
+    overflow: hidden;
+
+    padding: 0 30px;
+
+    opacity: 0;
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.3s ease,
+        padding 0.4s ease;
+}
+
+.rule-card.active .rule-content {
+    max-height: 5000px;
+
+    padding: 0 30px 35px;
+
+    opacity: 1;
+}
+
+.rule-content h4 {
+    color: var(--red);
+
+    font-size: 17px;
+
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.rule-content p,
+.rule-content li {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.rule-content ul {
+    padding-left: 20px;
+}
+
+.rule-content li {
+    margin-bottom: 6px;
+}
+
+.rule-intro {
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 80px;
+
+    padding: 45px 7%;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+
+    background: #050505;
+}
+
+footer p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .section {
+        padding: 90px 20px;
+    }
+
+    .rule-header {
+        padding: 22px 20px;
+    }
+
+    .rule-card.active .rule-content {
+        padding: 0 20px 30px;
+    }
+
+    .final-text {
+        padding: 30px 20px;
+    }
+}
