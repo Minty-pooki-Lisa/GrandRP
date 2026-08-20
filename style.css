@@ -2,9 +2,7 @@
 
 :root {
     --red: #ff1e2d;
-    --red-dark: #b5000b;
     --bg: #080808;
-    --bg-light: #101010;
     --card: #121212;
     --card-hover: #181818;
     --text: #ffffff;
@@ -25,6 +23,7 @@ body {
     color: var(--text);
     line-height: 1.7;
 }
+
 
 /* =========================
    NAVIGATION
@@ -71,7 +70,6 @@ body {
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
-
     transition: 0.25s;
 }
 
@@ -272,7 +270,7 @@ blockquote {
 
 
 /* =========================
-   RULES
+   REGELWERKE
 ========================= */
 
 .rules-section {
@@ -288,11 +286,8 @@ blockquote {
 .rule-card {
     border: 1px solid var(--border);
     border-radius: 14px;
-
     overflow: hidden;
-
     background: var(--card);
-
     transition: 0.3s;
 }
 
@@ -361,7 +356,7 @@ blockquote {
 
 
 /* =========================
-   RULE CONTENT
+   REGELWERK INHALT
 ========================= */
 
 .rule-content {
@@ -415,6 +410,79 @@ blockquote {
 
 
 /* =========================
+   KONTAKT
+========================= */
+
+.contact-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 7% 40px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 25px;
+
+    color: white;
+    text-decoration: none;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(255, 30, 45, 0.4);
+
+    background: var(--card-hover);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background: rgba(255, 30, 45, 0.12);
+
+    color: var(--red);
+
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.contact-card h3 {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.contact-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================
    FOOTER
 ========================= */
 
@@ -432,13 +500,15 @@ footer {
 
 footer p {
     margin-top: 10px;
+
     color: #666;
+
     font-size: 13px;
 }
 
 
 /* =========================
-   RESPONSIVE
+   HANDY
 ========================= */
 
 @media (max-width: 700px) {
@@ -474,4 +544,13 @@ footer p {
     .final-text {
         padding: 30px 20px;
     }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        padding: 90px 20px 30px;
+    }
+
 }

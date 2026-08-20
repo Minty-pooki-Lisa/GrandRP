@@ -8,12 +8,10 @@ ruleCards.forEach((card) => {
 
         const isActive = card.classList.contains("active");
 
-        // Alle anderen Regelwerke schließen
         ruleCards.forEach((otherCard) => {
             otherCard.classList.remove("active");
         });
 
-        // Angeclicktes Regelwerk öffnen
         if (!isActive) {
             card.classList.add("active");
         }
